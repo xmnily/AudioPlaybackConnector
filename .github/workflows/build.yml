@@ -24,6 +24,9 @@ jobs:
         with:
           python-version: '3.7'
 
+      - name: Fix Git Protocol
+        run: git config --global url."https://github.com/".insteadOf git://github.com/
+
       - name: Generate resources
         shell: bash
         run: |
